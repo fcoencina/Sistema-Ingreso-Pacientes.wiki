@@ -1,1 +1,6 @@
-Welcome to the INF236-2023-1-PAR201-GRUPO-1 wiki!
+Página de inicio de Wiki proyecto asignatura _INF236_ "Sistema de Ingreso de Pacientes SAPU".
+
+* [Modelo de Dominio](Modelo-de-Dominio)
+* [Diagrama de Contexto](Diagrama-de-Contexto)
+* [Diagramas de Secuencia](Diagramas-de-Secuencia)
+* [Entrega 4](Entrega-4)
