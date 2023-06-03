@@ -1,1 +1,0 @@
-Página de inicio de Wiki proyecto asignatura *INF236* "Sistema de Ingreso de Pacientes SAPU".
