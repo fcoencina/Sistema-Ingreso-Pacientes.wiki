@@ -38,7 +38,13 @@ propusimos.
 A continuación, hay imágenes de la aplicación funcionando y también hay un archivo PDF de la ficha de un paciente ingresado en el sistema: 
 
 
-![Inicio](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/d223b10d-4dcd-488f-93b7-89995fc15824)
-![Buscar Paciente](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/2e26069b-9f54-426d-bb6f-40fc3c5b81ac)
-![Anamnesis](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/427e7e45-4a3a-4739-9f8d-65189d2d0c27)
-[Ficha_Felipe_Cabello.pdf](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/files/11858651/Ficha_Felipe_Cabello.pdf)
+![Inicio](https://github.com/fco
+![Buscar Paciente](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/8919f27d-6d21-4cd8-b5b3-74f5737b7397)
+![Ingresar Paciente](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/1f6722c1-6799-4cf0-96e2-92ad4d5b7f3e)
+encina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/0ba5e063-6b20-448b-9931-b59629b8efa8)
+![Botón Acción](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/b18991bd-8fb6-455e-b40f-953ebd54f0a3)
+![Editar Info](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/de944f03-2b5f-4266-a9c9-7544a51d3f56)
+![Triage](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/8dfeb164-1059-4623-837a-5e9d0dca2343)
+![Anamnesis](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/32918dd1-28d5-4adb-ac0f-edb11f942b0e)
+![Ver Ficha](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/ed3224a9-b468-4d36-b017-9e32aa318aef)
+[Ficha_Felipe_Cabello.pdf](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/files/11858655/Ficha_Felipe_Cabello.pdf)
