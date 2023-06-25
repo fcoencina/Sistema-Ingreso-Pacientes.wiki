@@ -35,4 +35,10 @@ grupo nos pusimos ciertas metas realistas a cumplir en el plazo de entrega del p
 manejo del tiempo disponible y gracias a este buen manejo fue posible cumplir con las metas que nos
 propusimos.
 
-[Ficha_Felipe_Cabello.pdf](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/files/11858650/Ficha_Felipe_Cabello.pdf)
+A continuación, hay imágenes de la aplicación funcionando y también hay un archivo PDF de la ficha de un paciente ingresado en el sistema: 
+
+
+![Inicio](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/d223b10d-4dcd-488f-93b7-89995fc15824)
+![Buscar Paciente](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/2e26069b-9f54-426d-bb6f-40fc3c5b81ac)
+![Anamnesis](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/427e7e45-4a3a-4739-9f8d-65189d2d0c27)
+[Ficha_Felipe_Cabello.pdf](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/files/11858651/Ficha_Felipe_Cabello.pdf)
