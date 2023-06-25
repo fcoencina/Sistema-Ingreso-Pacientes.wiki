@@ -35,6 +35,4 @@ grupo nos pusimos ciertas metas realistas a cumplir en el plazo de entrega del p
 manejo del tiempo disponible y gracias a este buen manejo fue posible cumplir con las metas que nos
 propusimos.
 
-
-
-*Adjuntar Fotos*
+[Ficha_Felipe_Cabello.pdf](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/files/11858650/Ficha_Felipe_Cabello.pdf)
