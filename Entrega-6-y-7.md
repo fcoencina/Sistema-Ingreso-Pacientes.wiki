@@ -38,7 +38,7 @@ propusimos.
 A continuación, hay imágenes de la aplicación funcionando y también hay un archivo PDF de la ficha de un paciente ingresado en el sistema: 
 
 
-![Inicio](https://github.com/fco
+![Inicio](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/df720d71-1244-4691-a34e-0b63a775b0ca)
 ![Buscar Paciente](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/8919f27d-6d21-4cd8-b5b3-74f5737b7397)
 ![Ingresar Paciente](https://github.com/fcoencina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/1f6722c1-6799-4cf0-96e2-92ad4d5b7f3e)
 encina/INF236-2023-1-PAR201-GRUPO-1/assets/62400592/0ba5e063-6b20-448b-9931-b59629b8efa8)
